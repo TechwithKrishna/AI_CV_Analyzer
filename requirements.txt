@@ -1,0 +1,64 @@
+# -----------------------------
+# Frontend
+# -----------------------------
+streamlit
+
+
+# -----------------------------
+# Resume Parsing
+# -----------------------------
+pdfplumber
+python-docx
+docx2txt
+
+
+# -----------------------------
+# NLP Processing
+# -----------------------------
+nltk
+spacy
+
+
+# -----------------------------
+# Transformer Embeddings
+# -----------------------------
+sentence-transformers
+torch
+
+
+# -----------------------------
+# Similarity Calculation
+# -----------------------------
+scikit-learn
+
+
+# -----------------------------
+# Gemini LLM Integration
+# -----------------------------
+google-generativeai
+
+
+# -----------------------------
+# Environment Variables
+# -----------------------------
+python-dotenv
+
+
+# -----------------------------
+# Database
+# -----------------------------
+sqlalchemy
+
+
+# -----------------------------
+# Visualization (Optional)
+# -----------------------------
+matplotlib
+plotly
+
+
+# -----------------------------
+# Utilities
+# -----------------------------
+pandas
+numpy
